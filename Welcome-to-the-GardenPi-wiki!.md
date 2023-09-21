@@ -16,6 +16,7 @@ To work with I2C devices, it's helpful to have some basic utilities installed:
 
 ```bash 
 sudo apt-get update
+```bash
 sudo apt-get install -y i2c-tools
 
 
