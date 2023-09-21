@@ -16,23 +16,29 @@ To work with I2C devices, it's helpful to have some basic utilities installed:
 
 ```bash 
 sudo apt-get update
+```
+```bash
 sudo apt-get install -y i2c-tools
+```
 
 ## 3. Detect Connected I2C Devices
 After setting up, you can detect I2C devices connected to your Raspberry Pi:
 
 ```bash 
 i2cdetect -y 1
+```
 
 ## 4. Install Necessary Python Libraries
 1. Adafruit Blinka
 Adafruit Blinka is the CircuitPython compatibility layer for Raspberry Pi. Install it:
 ```bash 
 sudo pip3 install adafruit-blinka
+```
 2. Adafruit SHT4x
 To interface with the SHT4x series of temperature and humidity sensors, install the Adafruit SHT4x library:
 ```bash 
 sudo pip3 install adafruit-circuitpython-sht4x
+```
 
 
 
