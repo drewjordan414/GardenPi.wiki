@@ -11,3 +11,11 @@ Before you can use I2C, you'll need to enable it:
 3. Select I2C and choose <Yes> to enable it.
 4. Exit the configuration tool and reboot your Raspberry Pi
 
+## 2. Install I2C Utilities
+To work with I2C devices, it's helpful to have some basic utilities installed:
+
+``bash 
+sudo apt-get update
+sudo apt-get install -y i2c-tools
+
+
