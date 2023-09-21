@@ -14,7 +14,7 @@ Before you can use I2C, you'll need to enable it:
 ## 2. Install I2C Utilities
 To work with I2C devices, it's helpful to have some basic utilities installed:
 
-``bash 
+```bash 
 sudo apt-get update
 sudo apt-get install -y i2c-tools
 
